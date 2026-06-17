@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Base palette. We keep things minimal: a light surface in light mode and a
+ * deep neutral in dark mode. No gradients anywhere.
+ */
+:root {
+  color-scheme: light dark;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  @apply bg-neutral-50 text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+}
+
+/* Thin, unobtrusive scrollbars for the results table on desktop. */
+* {
+  scrollbar-width: thin;
+}
